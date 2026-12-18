@@ -1,5 +1,7 @@
 # cowork-router
 
+> **Note:** Modern agent harnesses (such as T3 Code) now subsume manual handoff documents. This repository is kept as an architectural reference artifact for routing and caching boundaries.
+
 Multi-agent routing and orchestration for practical software work: send each task to the cheapest model that can complete it safely, keep sessions small and auditable, and verify every result with evidence before handing it off.
 
 ## Routing at a glance
