@@ -16,8 +16,8 @@ Multi-agent routing and orchestration for practical software work: send each tas
                         | size, ambiguity, blast radius |
                         +-------+---------------+-------+
                                 |               |
-                 small, clear   |               |  wide, ambiguous,
-                 low blast radius|              |  or high risk
+                 small, clear    |               |  wide, ambiguous,
+                low blast radius |               |  or high risk
                                 v               v
                     +-------------------+  +----------------------+
                     | Fast / low-cost   |  | Deep-reasoning       |
